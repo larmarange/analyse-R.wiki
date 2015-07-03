@@ -1,4 +1,4 @@
-> Attention, j'ai notamment modifié (raccourci) les balises servant à indexer les fonctions et les packages.
+> À discuter. J'ai notamment modifié (raccourci) les balises servant à indexer les fonctions et les packages, et j'ai passé les noms de variables en `code` plutôt qu'en italiques.
 
 # Code
 
