@@ -56,15 +56,15 @@ Exemples :
 
 Le nom sera indiqué dans une balise `<code>` ou l'équivalent Markdown (_backticks_).
 
-Le package dont est issu cette fonction sera précisé dans un attribut "r-pkg". Le cas échéant (pour une méthode par exemple), on précisera dans un attribut "r-doc" le nom utilisé sur http://www.rdocumentation.org
+Le package dont est issu cette fonction sera précisé dans un attribut "data-rpkg". Le cas échéant (pour une méthode par exemple), on précisera dans un attribut "data-rdoc" le nom utilisé sur http://www.rdocumentation.org
 
 Exemples :  
 
-    _package_ `freq`{r-pkg="questionr"}
+    _package_ `freq`{data-rpkg="questionr"}
     
-    méthode `summary`{r-pkg="prevR" r-doc="summary-prevR-method"}
+    méthode `summary`{data-rpkg="prevR" data-rdoc="summary-prevR-method"}
 
-    classe `prevR`{r-pkg="prevR" r-doc="prevR-class"}
+    classe `prevR`{data-rpkg="prevR" data-rdoc="prevR-class"}
 
 # Objets, variables, arguments
 
