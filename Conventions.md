@@ -1,5 +1,7 @@
 > À discuter. J'ai notamment modifié (raccourci) les balises servant à indexer les fonctions et les packages, et j'ai passé les noms de variables en `code` plutôt qu'en italiques.
 
+> JL: pour la classe package on peut raccourcir en "pkg". Pour les fonctions, il me semble qu'on peut encore gagner une lettre avec `data-pkg`.
+
 - [Code](#code)
 - [Titres](#titres)
 - [Typographie](#typographie)
@@ -46,25 +48,25 @@ Exemple :
 
 # Packages R
 
-Le nom sera indiqué en gras, dans une balise strong avec une classe CSS égale à `"package"`.
+Le nom sera indiqué en gras, dans une balise strong avec une classe CSS égale à `"package"` ou `"pkg"`.
 
 Exemples :
 
-    <strong class="package">questionr</strong>
+    <strong class="pkg">questionr</strong>
 
 # Fonctions R
 
 Le nom sera indiqué dans une balise `<code>` ou l'équivalent Markdown (_backticks_).
 
-Le package dont est issu cette fonction sera précisé dans un attribut "data-rpkg". Le cas échéant (pour une méthode par exemple), on précisera dans un attribut "data-rdoc" le nom utilisé sur http://www.rdocumentation.org
+Le package dont est issu cette fonction sera précisé dans un attribut "data-pkg". Le cas échéant (pour une méthode par exemple), on précisera dans un attribut "data-rdoc" le nom utilisé sur http://www.rdocumentation.org
 
 Exemples :  
 
-    _package_ `freq`{data-rpkg="questionr"}
+    _package_ `freq`{data-pkg="questionr"}
     
-    méthode `summary`{data-rpkg="prevR" data-rdoc="summary-prevR-method"}
+    méthode `summary`{data-pkg="prevR" data-rdoc="summary-prevR-method"}
 
-    classe `prevR`{data-rpkg="prevR" data-rdoc="prevR-class"}
+    classe `prevR`{data-pkg="prevR" data-rdoc="prevR-class"}
 
 # Objets, variables, arguments
 
@@ -86,17 +88,17 @@ Exemples :
 
 Les encadrés sont précisés avec une balise `<div>` et la classe CSS appropriée. Les différentes classes disponibles sont :
 
-- info (bleu)
-- note (gris)
-- astuce (vert)
-- important (jaune)
-- attention (rouge)
+- info
+- note
+- astuce
+- important
+- attention
 
 # Figures
 
 Elles doivent être présentées au sein de balises `<figure>`.
 
-Le titre de la figure est précisé avec une balise `<figcaption>`.
+Le titre de la figure est précisé avec une balise `<figcaption>` situé sous la figure.
 
 La numérotation est automatique.
 
