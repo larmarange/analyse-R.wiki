@@ -3,13 +3,13 @@
 - [Code](#code)
 - [Titres](#titres)
 - [Typographie](#typographie)
-- [Nom de logiciel](#nom-de-logiciel)
-- [Mot étranger](#mot-etranger)
+- [Noms de logiciels](#nom-de-logiciel)
+- [Mots étrangers](#mot-étranger)
 - [Packages R](#packages-r)
 - [Fonctions R](#fonctions-r)
 - [Objets, variables, arguments](#objets-variables-arguments)
 - [Valeurs manquantes](#valeurs-manquantes)
-- [Encadrés](#encadres)
+- [Encadrés](#encadrés)
 - [Figures](#figures)
 - [Concepts](#concepts)
 
@@ -28,7 +28,7 @@ Ne pas inclure de numérotation.
 
 La fonction 'smart punctuation' est limitée pour le français : il importera donc d'insérer en caractères UTF-8 les __guillemets français__ ainsi que les __espaces insécables__ avant les ponctuations.
 
-# Nom de logiciel
+# Noms de logiciels
 
 Le nom sera indiqué en **gras**.
 
@@ -36,7 +36,7 @@ Exemple :
 
     **Word** a planté
 
-# Mot étranger
+# Mots étrangers
 
 Le mot sera indiqué en _italiques_.
 
