@@ -112,4 +112,4 @@ Pour saisir une entrée secondaire, on utilisera un <em> vide
 
     <dfn data-index="entrée secondaire"></dfn>
 
-On utilisera <dfn lang="en">...</dfn> pour spécifier une entrée en anglais.
+On utilisera `<dfn lang="en">`... `</dfn>` pour spécifier une entrée en anglais.
