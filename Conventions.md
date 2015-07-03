@@ -1,6 +1,4 @@
-> À discuter. J'ai notamment modifié (raccourci) les balises servant à indexer les fonctions et les packages, et j'ai passé les noms de variables en `code` plutôt qu'en italiques.
-
-> JL: pour la classe package on peut raccourcir en "pkg". Pour les fonctions, il me semble qu'on peut encore gagner une lettre avec `data-pkg`.
+> À discuter dans [ce fil](https://github.com/larmarange/analyse-R/issues/41).
 
 - [Code](#code)
 - [Titres](#titres)
