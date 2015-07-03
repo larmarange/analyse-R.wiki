@@ -7,3 +7,14 @@ Dès lors, on essaierai tant que faire se peut de prioriser l'utilisation de cer
 * graphiques : ggplot2 > lattice > base
 * import / export : haven, readr, readxl > foreign > autres
 * données : data.table/data_frame > data.frame > matrix > autres
+
+Plus généralement, il s'agit de faire tout ce qu'on peut avec les packages du *Hadleyverse*, qui sont rapides et cohérents entre eux :
+
+* dplyr (et donc la classe tbl_df dès que possible, plus d'emmerdes avec stringsAsFactors)
+* data.table (certes n'appartenant pas au *Hadleyverse* mais très puissant et compatible)
+* reshape2 (installé avec ggplot2) 
+* ggplot2, of course
+* haven, readr, readxl
+* broom 
+* rvest et httr pour le scraping
+* stringr et lubridate pour les chaînes de texte / dates
