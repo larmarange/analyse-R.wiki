@@ -1,6 +1,6 @@
-1. __Prise en main__ : tout ce qu'il faut pour installer R, importer des données, les reformater avant analyse, et savoir trouver de l'aide
-2. __Analyse__ : deux parties, non modélisée et modélisée
-3. __Avancé__ : tout le reste
+1. __Prise en main__ : tout ce qu'il faut pour installer R, importer des données, les reformater avant analyse, et savoir trouver de l'aide : la base pour être capable de faire n'importe quoi sur un dataset par la suite
+2. __Analyse__ : deux parties, non modélisée (univariée, bivariée, avec une partie statistique et une partie visualisation à chaque fois) et modélisée
+3. __Avancé__ : tout le reste, avec des astuces, des cas d'étude
 
 ## Prise en main
 
@@ -12,10 +12,10 @@
 
 ### Partie 1. Statistiques introductives
 
-- Statistiques univariées
-- Graphiques univariés avec R base
-- Statistiques bivariées
-- Graphiques bivariés avec R base + ggplot2
+- Statistiques univariées [fr]
+- Graphiques univariés avec R base [fr]
+- Statistiques bivariées [fr]
+- Graphiques bivariés avec R base + ggplot2 [fr]
 - Données pondérées : `survey`
 - Graphiques d'objets `survey` avec `ggplot2`
 
@@ -24,3 +24,14 @@
 - chapitres régression (glm + survey)
 - chapitres ACP/ACM/etc.
 - survie, séquences, etc.
+
+## Avancé
+
+### Astuces
+
+- calcul de l'âge
+
+### Syntaxe
+
+- notation “équation”
+- exemples d'extensions `ggplot2` : `ggfortify` (avec exemples), `GGally`
