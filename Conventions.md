@@ -38,11 +38,11 @@ Exemple :
 
 # Mots étrangers
 
-Le mot sera indiqué avec une balise `span`.
+Le mot sera indiqué en _italique_.
 
 Exemple :
 
-    le <span lang="en">package</span>
+    le _package_
 
 ## Packages R
 
