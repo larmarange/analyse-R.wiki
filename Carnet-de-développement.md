@@ -18,3 +18,10 @@ Plus généralement, il s'agit de faire tout ce qu'on peut avec les packages du 
 * broom 
 * rvest et httr pour le scraping
 * stringr et lubridate pour les chaînes de texte / dates
+
+## Notes sur l'utilisation conjointe de dplyr et data.table
+
+Dans les versions récentes de `dplyr`, les fonctionnalités de `dplyr` peuvent s'appliquer à un objet `data.table`.
+Autrement dit, il suffit que la classe de l'objet soit `c("data.table", "data.frame")`.
+
+Dans le cas un peut particulier où l'on souhaite créer un objet qui soit à la fois un `data.table` et un `data_frame` (et qui sera interprété correctement quel que soit la combinaison de packages chargée en mémoire), il faut lui appliquer manuellement les classes `c("data.table", "tbl_df", "tbl", "data.frame")` avec la classe `"data.table"` en premier pour que la syntaxe des `[` soit correctement interprétée.
