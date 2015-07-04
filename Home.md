@@ -1,1 +1,2 @@
-Welcome to the analyse-R wiki!
+- [[Carnet de développement]] : la todo-list
+- [[Conventions]] pour l'écriture des chapitres
