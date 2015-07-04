@@ -105,7 +105,7 @@ Une longue citation avec `<blockquote>` ou les chevrons markdown. On précisera 
 
 Les encadrés sont précisés avec une balise `<div>` et la classe CSS appropriée. Les différentes classes disponibles sont :
 
-- note (gris)
+- note (bleu)
 - important (rouge)
 
 ## Figures
