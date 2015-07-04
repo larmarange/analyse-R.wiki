@@ -21,7 +21,7 @@
 
 ### Partie 2. Statistiques intermédiaires
 
-- 2 chapitres “Régression” lm, glm, survey
+- 2 chapitres “Régression” lm, glm, survey, broom
 - 2 chapitres “Clustering” : ACP, ACM, etc.
 
 ### Partie 3. Statistiques avancées
@@ -41,6 +41,7 @@
 ### Syntaxe
 
 - notation “équation”
+- utiliser `reshape2` et `tidyr`
 
 ### Graphiques
 
