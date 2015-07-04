@@ -1,2 +1,3 @@
 - [[Carnet de développement]] : la todo-list
 - [[Conventions]] pour l'écriture des chapitres
+- [[Auteurs et relecteurs]]
