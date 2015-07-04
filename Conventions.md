@@ -38,11 +38,11 @@ Exemple :
 
 # Mots étrangers
 
-Le mot sera indiqué en _italiques_.
+Le mot sera indiqué avec une balise `span`.
 
 Exemple :
 
-    le _package_
+    le <span lang="en">package</span>
 
 ## Packages R
 
@@ -87,6 +87,19 @@ Exemples :
 Une saisie clavier sera mentionnée avec `<kbd>` :
 
     Appuyez sur <kbd>CTRL</kbd> et <kbd>Enter</kbd>
+
+Le titre d'un ouvrage / document avec `<cite>` :
+
+    Voir <cite>Introduction à R</cite> de Julien
+
+Une courte citation dans le texte avec `<q>`.
+
+Une longue citation avec `<blockquote>` ou les chevrons markdown. On précisera la source dans `<footer>` :
+
+    > L'âge est une des caractéristiques fondamentales de la structure des populations.
+    > On l'exprime généralement en années, ou en années et mois, voire en mois et jours.
+    >
+    > <footer>Source : [<cite>Demopædia</cite> (322)](http://fr-ii.demopaedia.org/wiki/32#322)</footer>
 
 ## Encadrés
 
