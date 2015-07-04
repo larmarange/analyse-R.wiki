@@ -21,11 +21,15 @@
 
 ### Partie 2. Statistiques intermédiaires
 
-- chapitres régression (glm + survey)
-- chapitres ACP/ACM/etc.
-- survie, séquences, etc.
+- chapitres “Régression” lm, glm, survey
+- chapitres “Clustering” : ACP, ACM, etc.
 
 ## Avancé
+
+- survie
+- séquences
+- carto
+- réseaux
 
 ### Astuces
 
