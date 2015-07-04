@@ -13,22 +13,22 @@
 - [Figures](#figures)
 - [Concepts](#concepts)
 
-# Code
+## Code
 
 Pour tout ce qui concerne le style du code R, on peut se fixer comme objectif de suivre le guide de Hadley Wickham : http://adv-r.had.co.nz/Style.html
 
-# Titres
+## Titres
 
 A l'intérieur d'un chapitre, on utilisera des titres de niveau 2 ou inférieur,
 le niveau `h1` étant réservé pour le titre de chapitre.
 
 Ne pas inclure de numérotation.
 
-# Typographie
+## Typographie
 
 La fonction 'smart punctuation' est limitée pour le français : il importera donc d'insérer en caractères UTF-8 les __guillemets français__ ainsi que les __espaces insécables__ avant les ponctuations.
 
-# Noms de logiciels
+## Noms de logiciels
 
 Le nom sera indiqué en **gras**.
 
@@ -44,7 +44,7 @@ Exemple :
 
     le _package_
 
-# Packages R
+## Packages R
 
 Le nom sera indiqué en gras, dans une balise strong avec une classe CSS égale à `"package"` ou `"pkg"`.
 
@@ -52,7 +52,7 @@ Exemples :
 
     <strong class="pkg">questionr</strong>
 
-# Fonctions R
+## Fonctions R
 
 Le nom sera indiqué dans une balise `<code>` ou l'équivalent Markdown (_backticks_).
 
@@ -66,7 +66,7 @@ Exemples :
 
     classe `prevR`{data-pkg="prevR" data-rdoc="prevR-class"}
 
-# Objets, variables, arguments
+## Objets, variables, arguments
 
 Balise `<code>` ou équivalent Markdown (_backticks_).
 
@@ -78,11 +78,17 @@ Exemples :
 
     la variable `diplome` mesure...
 
-# Valeurs manquantes
+## Valeurs manquantes
 
 `NA`
 
-# Encadrés
+## Autres balises HTML
+
+Une saisie clavier sera mentionnée avec `<kbd>` :
+
+    Appuyez sur <kbd>CTRL</kbd> et <kbd>Enter</kbd>
+
+## Encadrés
 
 Les encadrés sont précisés avec une balise `<div>` et la classe CSS appropriée. Les différentes classes disponibles sont :
 
@@ -92,7 +98,7 @@ Les encadrés sont précisés avec une balise `<div>` et la classe CSS appropri�
 - important
 - attention
 
-# Figures
+## Figures
 
 Elles doivent être présentées au sein de balises `<figure>`.
 
@@ -100,7 +106,7 @@ Le titre de la figure est précisé avec une balise `<figcaption>` situé sous l
 
 La numérotation est automatique.
 
-# Concepts
+## Concepts
 
 Sont indiqués avec `<dfn>` ... `</dfn>`. Permettent de produire un index des concepts.
 
