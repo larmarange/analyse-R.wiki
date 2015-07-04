@@ -24,12 +24,14 @@
 - chapitres “Régression” lm, glm, survey
 - chapitres “Clustering” : ACP, ACM, etc.
 
-## Avancé
+### Partie 3. Statistiques avancées
 
 - survie
 - séquences
 - carto
 - réseaux
+
+# Extras
 
 ### Astuces
 
