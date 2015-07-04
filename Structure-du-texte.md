@@ -29,8 +29,8 @@
 - modèles mixtes : lmer
 - survie
 - séquences
-- carto
-- réseaux
+- 2 chapitres : carto + carto/modèles ou alors carto/réseaux ?
+- 2 chapitres : réseaux + réseaux dynamiques ou alors réseaux/carto ?
 
 # Extras
 
