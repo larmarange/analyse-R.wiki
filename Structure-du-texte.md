@@ -12,9 +12,9 @@
 
 ### Partie 1. Statistiques introductives
 
-- Statistiques univariées [fr]
-- Graphiques univariés avec R base [fr]
-- Statistiques bivariées [fr]
+- Statistiques univariées [fr, jl]
+- Graphiques univariés avec R base [fr, jl]
+- Statistiques bivariées [fr, jl]
 - Graphiques bivariés avec R base + ggplot2 [fr]
 - Données pondérées : `survey`
 - Graphiques d'objets `survey` avec `ggplot2`
@@ -45,3 +45,5 @@
 ### Graphiques
 
 - exemples d'extensions `ggplot2` : `ggfortify` (avec exemples), `GGally`
+- graphiques interactifs
+- Shiny : ex. l'appli "Prénoms" de Baptiste Coulmont ?
