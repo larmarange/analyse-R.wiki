@@ -22,7 +22,7 @@ Pour tout ce qui concerne le style du code R, on peut se fixer comme objectif de
 A l'intérieur d'un chapitre, on utilisera des titres de niveau 2 ou inférieur,
 le niveau `h1` étant réservé pour le titre de chapitre.
 
-Ne pas inclure de numérotation.
+Ne pas inclure de numérotation, et n'utiliser que du texte simple (pas de markup pour les fonctions, packages, etc.), pour ne pas interférer avec la table des matières.
 
 ## Typographie
 
