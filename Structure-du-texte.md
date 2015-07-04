@@ -21,11 +21,12 @@
 
 ### Partie 2. Statistiques intermédiaires
 
-- chapitres “Régression” lm, glm, survey
-- chapitres “Clustering” : ACP, ACM, etc.
+- 2 chapitres “Régression” lm, glm, survey
+- 2 chapitres “Clustering” : ACP, ACM, etc.
 
 ### Partie 3. Statistiques avancées
 
+- modèles mixtes : lmer
 - survie
 - séquences
 - carto
@@ -40,4 +41,7 @@
 ### Syntaxe
 
 - notation “équation”
+
+### Graphiques
+
 - exemples d'extensions `ggplot2` : `ggfortify` (avec exemples), `GGally`
