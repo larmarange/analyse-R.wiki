@@ -21,6 +21,6 @@
 
 ### Partie 2. Statistiques intermédiaires
 
-- chapitres régression
+- chapitres régression (glm + survey)
 - chapitres ACP/ACM/etc.
 - survie, séquences, etc.
