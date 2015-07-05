@@ -39,7 +39,7 @@
   - données : questionr::hdv2003
   - classe : survey
   - contenu :
-- __Graphiques d'objets pondérés (avec survey + ggplot2)
+- __Graphiques d'objets pondérés__ (avec survey + ggplot2)
   - auteur(s) : 
   - données : 
   - classe : 
