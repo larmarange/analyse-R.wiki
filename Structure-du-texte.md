@@ -1,6 +1,6 @@
 1. __Prise en main__ : tout ce qu'il faut pour installer R et charger des données
 2. __Analyse__ : trois parties
-  - introductives (non modélisée, univariée et bivariée, avec une partie stat. et une partie viz. à chaque fois)
+  - introductives (non modélisée, avec une partie stat. et une partie viz. à chaque fois)
   - intermédiaires (modélisée)
   - avancée (hyper-modélisée)
 3. __Extras__ : astuces, syntaxes, graphiques, interactif, etc.
