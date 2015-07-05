@@ -123,21 +123,39 @@
 
 ### Syntaxe
 
-- programmation de base/control flow : if/else, for/while, stopifnot/message/warning/error… : [discussion](https://github.com/larmarange/analyse-R/issues/33)
-- notation “équation”
-- utiliser `reshape2` et `tidyr`
-- expressions régulières : [discussion](https://github.com/larmarange/analyse-R/issues/37)
-- récupération de données Web (i.e. scraping HTML/XML avec XPath + fichiers JSON) : [discussion](https://github.com/larmarange/analyse-R/issues/38)
-- data.table : [discussion](https://github.com/larmarange/analyse-R/issues/6)
+- __programmation de base__/control flow : [discussion](https://github.com/larmarange/analyse-R/issues/33)
+  - conditions : if/else
+  - boucles : for/while
+  - messages : print, cat
+  - contrôle : stopifnot, message/warning/error
+- __notation “équation”__
+  - y ~ x
+  - y ~ x + z
+  - y ~ 1 | z
+- __transposition lignes/colonnes__
+  - avec `reshape2` (à privilégier, inclus dans ggplot2, facile d'emploi)
+  - avec `tidyr` (plus rapide, plus avancé)
+- __expressions régulières__ : [discussion](https://github.com/larmarange/analyse-R/issues/37)
+  - grepl
+  - gsub
+  - str_count, str_match
+  - str_extract, str_extract_all
+- __récupération de données Web__ : [discussion](https://github.com/larmarange/analyse-R/issues/38)
+  - scraping HTML/XML avec XPath : rvest (XML en backend)
+  - fichiers JSON
+- __data.table__ : [discussion](https://github.com/larmarange/analyse-R/issues/6)
 
 ### Graphiques
 
-- diagrammes : [discussion](https://github.com/larmarange/analyse-R/issues/16)
-- exemples d'extensions `ggplot2` : `ggfortify` (avec exemples), `GGally`
-- réseaux dynamiques :
+- __diagrammes__ : [discussion](https://github.com/larmarange/analyse-R/issues/16)
+- __extensions ggplot2__
+  - `ggfortify`
+  - `GGally`
+- __réseaux dynamiques__
   - avec Gephi + Sigma.js
   - avec R + .gif (animation)
   - avec d3 ou ndtv
-- graphiques interactifs
+- __graphiques interactifs__
   - ggvis
+- __interfaces interactives__
   - Shiny : ex. l'appli "Prénoms" de Baptiste Coulmont ?
