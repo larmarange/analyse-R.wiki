@@ -23,7 +23,7 @@
 
 > _Principes_ (à discuter) :  
 > P1. mix de données micro et macro, principalement non libellées et non pondérées (sauf sur la fin)  
-> P2. utiliser la classe data_frame pour rentabiliser l'apprentissage de dplyr ? quel bénéfice réel à ce stade ?  
+> P2. utiliser la classe data_frame pour rentabiliser l'apprentissage de dplyr ? quel bénéfice réel à ce stade ? [Discussion](https://github.com/larmarange/analyse-R/issues/24) 
 > P3. ne rien inclure qui suppose une connaissance des distributions théoriques, laisser ça pour les deux premiers chapitres de stats. intermédiaires
 
 - __Statistiques univariées__
