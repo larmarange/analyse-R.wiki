@@ -5,7 +5,7 @@
   - avancée (hyper-modélisée)
 3. __Extras__ : astuces, syntaxes, graphiques, interactif, etc.
 
-## Prise en main
+## Prise en main : [discussion](https://github.com/larmarange/analyse-R/issues/45)
 
 - Installation
 - …
