@@ -58,7 +58,7 @@
   - données : 
   - classe : 
   - contenu : graphiques de mesures nominales/ordinales
-- __Données pondérées__ (avec survey)
+- __Données pondérées__ (avec survey) ([discussion](https://github.com/larmarange/analyse-R/issues/46))
   - auteur(s) : jl
   - données : questionr::hdv2003
   - classe : survey
