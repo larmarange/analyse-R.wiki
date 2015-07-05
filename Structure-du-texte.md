@@ -12,7 +12,7 @@
 
 ### Partie 1. Statistiques introductives
 
-> _Principes_ : mix de données micro et macro ; non pondérées (sauf sur la fin) ; utilisant la classe data_frame pour rentabiliser l'apprentissage de dplyr ; __suggestion__ : ne rien inclure qui suppose une connaissance des distributions théoriques (donc pas de t-test, pas de test du khi-deux), et garder tout ça pour deux chapitres "tests paramétriques" et "tests non paramétriques"
+> _Principes_ : mix de données micro et macro ; non pondérées (sauf sur la fin) ; utilisant la classe data_frame pour rentabiliser l'apprentissage de dplyr ; __suggestion__ : ne rien inclure qui suppose une connaissance des distributions théoriques, laisser ça pour les deux premiers chapitres de stats. intermédiaires
 
 - __Statistiques univariées__
   - auteur(s) : fb, jl
@@ -57,6 +57,16 @@
 
 ### Partie 2. Statistiques intermédiaires
 
+- __Comparaisons 1. Moyennes__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : tests paramétriques
+- __Comparaisons 2. Proportions__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : tests non paramétriques (khi-deux, odds ratios)
 - __Régression 1. linéaire simple et multiple__ (avec lm + broom)
   - auteur(s) : 
   - données : 
@@ -89,12 +99,12 @@
 2 chapitres __cartographie__ : [discussion](https://github.com/larmarange/analyse-R/issues/14)
 
 - carto simple
-- carto/modèles, ou alors carto/réseaux ? 
+- carto/modèles (carto/réseaux ?)
 
 2 chapitres __réseaux__ :
 
 - réseaux statiques (one-mode et two-mode)
-- réseaux/modèles, ou alors réseaux/carto ?
+- réseaux/modèles
 - réseaux dynamiques : cf. extras
 
 # Extras
