@@ -1,3 +1,5 @@
+## Structure générale ([discussion](https://github.com/larmarange/analyse-R/issues/45))
+
 1. __Prise en main__ : tout ce qu'il faut pour installer R et charger des données
 2. __Analyse__ : trois parties
   - introductives (non modélisée, avec une partie stat. et une partie viz. à chaque fois)
@@ -5,7 +7,7 @@
   - avancée (hyper-modélisée)
 3. __Extras__ : astuces, syntaxes, graphiques, interactif, etc.
 
-## Prise en main : [discussion](https://github.com/larmarange/analyse-R/issues/45)
+## Prise en main : 
 
 - Installation
 - …
