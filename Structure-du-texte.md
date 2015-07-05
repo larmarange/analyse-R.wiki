@@ -12,7 +12,7 @@
 
 ### Partie 1. Statistiques introductives
 
-> _Principes_ : données micro et macro ; non pondérées, puis pondérées ; utilisant la classe data_frame pour rentabiliser l'apprentissage de dplyr ; __suggestion__ : ne rien inclure qui suppose une connaissance des distributions théoriques (donc pas de t-test, pas de test du khi-deux), et garder tout ça pour deux chapitres "tests paramétriques" et "tests non paramétriques"
+> _Principes_ : mix de données micro et macro ; non pondérées (sauf sur la fin) ; utilisant la classe data_frame pour rentabiliser l'apprentissage de dplyr ; __suggestion__ : ne rien inclure qui suppose une connaissance des distributions théoriques (donc pas de t-test, pas de test du khi-deux), et garder tout ça pour deux chapitres "tests paramétriques" et "tests non paramétriques"
 
 - __Statistiques univariées__
   - auteur(s) : fb, jl
@@ -32,8 +32,18 @@
 - __Graphiques bivariés__ (avec R base + ggplot2) : [discussion](https://github.com/larmarange/analyse-R/issues/13)
   - auteur(s) : fb
   - données : debt (pays-années)
-  - classe : data_frame
+  - classe : data_frame (mais en fait pas nécessaire)
   - contenu : démo de ggplot2 avec geom_point, geom_line, geom_smooth, aes, scale, facet
+- __Données libellées__ (importées via haven)
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : exemples de factor, relevel, etc.
+- __Graphiques de données libellées__ (avec ggplot2)
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : graphiques de mesures nominales/ordinales
 - __Données pondérées__ (avec survey)
   - auteur(s) : jl
   - données : questionr::hdv2003
@@ -43,14 +53,30 @@
   - auteur(s) : 
   - données : 
   - classe : 
-  - contenu :
+  - contenu : geom_pointrange
 
 ### Partie 2. Statistiques intermédiaires
 
 - __Régression 1. linéaire simple et multiple__ (avec lm + broom)
+  - auteur(s) : 
+  - données : 
+  - classe : lm, survey
+  - contenu : lm + broom, diagnostics
 - __Régression 2. logistique__ (avec glm + broom, puis svyglm)
+  - auteur(s) : 
+  - données : 
+  - classe : glm, survey
+  - contenu : glm + broom, svyglm
 - __Clustering 1. CA, PCA__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : analyse de correspondances, composantes principales
 - __Clustering 2. MCA__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : variables supplémentaires
 
 ### Partie 3. Statistiques avancées
 
@@ -59,8 +85,17 @@
 - survie
 - séquences
 - séries temporelles : [discussion](https://github.com/larmarange/analyse-R/issues/39)
-- 2 chapitres : carto + carto/modèles ou alors carto/réseaux ? [discussion](https://github.com/larmarange/analyse-R/issues/14)
-- 2 chapitres : réseaux + réseaux dynamiques ou alors réseaux/carto ?
+
+2 chapitres __cartographie__ : [discussion](https://github.com/larmarange/analyse-R/issues/14)
+
+- carto simple
+- carto/modèles, ou alors carto/réseaux ? 
+
+2 chapitres __réseaux__ :
+
+- réseaux statiques (one-mode et two-mode)
+- réseaux/modèles, ou alors réseaux/carto ?
+- réseaux dynamiques : cf. extras
 
 # Extras
 
@@ -82,5 +117,10 @@
 
 - diagrammes : [discussion](https://github.com/larmarange/analyse-R/issues/16)
 - exemples d'extensions `ggplot2` : `ggfortify` (avec exemples), `GGally`
+- réseaux dynamiques :
+  - avec Gephi + Sigma.js
+  - avec R + .gif (animation)
+  - avec d3 ou ndtv
 - graphiques interactifs
-- Shiny : ex. l'appli "Prénoms" de Baptiste Coulmont ?
+  - ggvis
+  - Shiny : ex. l'appli "Prénoms" de Baptiste Coulmont ?
