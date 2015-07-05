@@ -1,12 +1,18 @@
-1. __Prise en main__ : tout ce qu'il faut pour installer R, importer des données, les reformater avant analyse, et savoir trouver de l'aide : la base pour être capable de faire n'importe quoi sur un dataset par la suite
-2. __Analyse__ : deux parties, non modélisée (univariée, bivariée, avec une partie statistique et une partie visualisation à chaque fois) et modélisée
-3. __Avancé__ : tout le reste, avec des astuces, des cas d'étude
+1. __Prise en main__ : tout ce qu'il faut pour installer R et charger des données
+2. __Analyse__ : trois parties, introductives (non modélisée, univariée et bivariée, avec une partie statistique et une partie visualisation à chaque fois), intermédiaires (modélisée), avancée
+3. __Extras__ : astuces, syntaxes, graphiques, interactif, etc.
 
 ## Prise en main
 
 - Installation
 - …
 - Où trouver de l'aide
+
+> À la fin de de cette section, le lecteur sait :  
+> - installer R  
+> - y importer des données  
+> - les reformater a minima avant analyse  
+> - chercher de l'aide
 
 ## Analyse 
 
