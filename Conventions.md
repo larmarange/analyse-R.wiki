@@ -56,15 +56,24 @@ Exemples :
 
 Le nom sera indiqué dans une balise `<code>` ou l'équivalent Markdown (_backticks_).
 
-Le package dont est issu cette fonction sera précisé dans un attribut "data-pkg". Le cas échéant (pour une méthode par exemple), on précisera dans un attribut "data-rdoc" le nom utilisé sur http://www.rdocumentation.org
-
-Exemples :  
+Le package dont est issu cette fonction sera précisé dans un attribut "data-pkg". Exemples :  
 
     _package_ `freq`{data-pkg="questionr"}
-    
-    méthode `summary`{data-pkg="prevR" data-rdoc="summary-prevR-method"}
 
-    classe `prevR`{data-pkg="prevR" data-rdoc="prevR-class"}
+Un lien vers la page de documentation sur rdocumentation.org sera généré automatiquement, dans le cas
+présent vers http://www.rdocumentation.org/packages/questionr/functions/freq
+
+Le cas échéant (pour une méthode par exemple ou si plusieurs fonctions sont dcoumentées sur une même page), 
+on précisera dans un attribut "data-rdoc" le nom utilisé sur http://www.rdocumentation.org 
+(après `/functions/` dans l'URL de la page de doc).
+
+Ainsi pour la méthode `kde` des objets **prevR**, documentée sur http://www.rdocumentation.org/packages/prevR/functions/kde-prevR-method on fera :
+    
+    méthode `kde`{data-pkg="prevR" data-rdoc="kde-prevR-method"}
+
+Pour la fonction `tail` de l'extension **utils** qui est documentée sur la même page que `head` :
+
+    la fonction `tail`{data-pkg="utils" data-rdoc="head"}
 
 ## Objets, variables, arguments
 
