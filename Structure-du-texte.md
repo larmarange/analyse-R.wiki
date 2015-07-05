@@ -12,7 +12,10 @@
 
 ### Partie 1. Statistiques introductives
 
-> _Principes_ : mix de données micro et macro ; non pondérées (sauf sur la fin) ; utilisant la classe data_frame pour rentabiliser l'apprentissage de dplyr ; __suggestion__ : ne rien inclure qui suppose une connaissance des distributions théoriques, laisser ça pour les deux premiers chapitres de stats. intermédiaires
+> _Principes_ (à discuter) :  
+> P1. mix de données micro et macro, principalement non libellées et non pondérées (sauf sur la fin)  
+> P2. utiliser la classe data_frame pour rentabiliser l'apprentissage de dplyr ? quel bénéfice réel à ce stade ?  
+> P3. ne rien inclure qui suppose une connaissance des distributions théoriques, laisser ça pour les deux premiers chapitres de stats. intermédiaires
 
 - __Statistiques univariées__
   - auteur(s) : fb, jl
@@ -56,6 +59,10 @@
   - contenu : geom_pointrange
 
 ### Partie 2. Statistiques intermédiaires
+
+> _Principes_ (à discuter) :  
+> P1. faire des "paires" de chapitres  
+> P2. utiliser broom et survey partout où c'est possible
 
 - __Comparaisons 1. Moyennes__
   - auteur(s) : 
