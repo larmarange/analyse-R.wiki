@@ -35,46 +35,46 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 
 ### Prise en main [manipuler_pem_]
 
-- _Présentation et Philosophie_
+- __Présentation et Philosophie__
     - Extrait du chapitre actuel _Présentation et Installation_
-- _Installation de R et Rstudio_
+- __Installation de R et Rstudio__
     - Extrait du chapitre actuel _Présentation et Installation_
-- _Extensions_
+- __Extensions__
     - Extrait du chapitre actuel _Présentation et Installation_
-- _Premier contact_
-- _Premier travail avec les données_
-- _Organiser ses fichiers_
-- _Import/Export de données_
-- _Variables_
+- __Premier contact__
+- __Premier travail avec les données__
+- __Organiser ses fichiers__
+- __Import/Export de données__
+- __Variables__
     - Extrait du chapitre actuel _Manipulation de données_
     - Introduction des facteurs, puis des données labellisées (différences de structures)
-- _Indexation_
+- __Indexation__
     - Extrait du chapitre actuel _Présentation et Installation_
     - Indexation directe, par nom, par condition
     - R Base only
-- _Recodages de variables_
+- __Recodages de variables__
     - Extrait du chapitre actuel _Présentation et Installation_
     - R Base only + interfaces interactives de questionr
-- _Exporter des graphiques_
-- _Où trouver de l'aide ?_
+- __Exporter des graphiques__
+- __Où trouver de l'aide ?__
 
 ### Manipulation de données (intermédiaire) [manipuler_inter_]
 
-Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois 
+> Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois comment faire avec R Base, dplyr et data.table, successivement.
 
-- _Introduction à dplyr_
-- _Introduction à data.table_
-- _Doublons et valeurs uniques_
-- _Tris_
+- __Introduction à dplyr__
+- __Introduction à data.table__
+- __Doublons et valeurs uniques__
+- __Tris__
     - Extrait du chapitre actuel _Présentation et Installation_
     - R Base + dplyr + data.table
-- _Sous-populations_
+- __Sous-populations__
     - Extrait du chapitre actuel _Présentation et Installation_
     - R Base + dplyr + data.table
-- _Fusion de tables_
+- __Fusion de tables__
     - Extrait du chapitre actuel _Présentation et Installation_
     - R Base + dplyr + data.table
-- _Gestion des dates_
+- __Gestion des dates__
     - R Base et lubridate
     - les différents formats de dates
     - intervalles, périodes, durées
@@ -82,24 +82,139 @@ Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a �
 
 ### Manipulations de données (avancé) [manipuler_avance_]
 
-- _Aggrégation_
+- __Aggrégation__
     - summarise, by...
     - min, max, mean, first, last...
-- _Fonctions à fenêtre_
+- __Fonctions à fenêtre__
     - lead, lag
     - ranking
     - cumulative functions
     - rolling functions (RcppRoll) 
-- _Remodeler ses données_
+- __Remodeler ses données__
     - tidy data
     - reshape2, tidyr
-- _Manipuler du texte_
+- __Manipuler du texte__
     - stringin stringr
     - readxml?
-- _Bases de données SQL_
-- _Collecter des données sur le web_
+- __Bases de données SQL__
+- __Collecter des données sur le web__
   - scraping HTML/XML avec XPath : rvest (XML en backend)
   - fichiers JSON
+
+
+## Analyser [analyser_] 
+
+### Statistiques introductives [analyser_intro_]
+
+> On utilisera à la fois des données de types micro (e.g. hdv2009) et macro (e.g. rp99), en précisant à chaque fois que c'est nécessaires les différences entre facteurs et données labellisées.
+>
+> On ne présentera pas ici les avantages d'utiliser dplyr ou data.table. Normalement, toutes les fonctions présentées seront compatibles à la fois avec les data.frame, les tbl_df et les data.table. Si certaines fonctions de R base n'était pas compatible, il faudra faire un encadré.
+>
+>Ne rien inclure qui suppose une connaissance des distributions théoriques, laisser ça pour les deux premiers chapitres de stats. intermédiaires.
+
+
+- __Statistiques univariées__
+  - auteur(s) : fb, jl
+  - données : questionr::hdv2003 (individus)
+  - classe : data.frame
+  - contenu : distributions (histogrammes, proportions), one-tailed tests
+- __Graphiques univariés__ (avec R base)
+  - auteur(s) : fb, jl
+  - données : questionr::rp99 (communes)
+  - classe : data.frame
+  - contenu : distributions (kernel density, ecdf), export via R et via RStudio
+- __Statistiques bivariées__
+  - auteur(s) : fb, jl
+  - données : questionr::hdv2003
+  - classe : data.frame
+  - contenu : corrélation, tableaux croisés
+- __Graphiques bivariés__ (avec R base + ggplot2) : [discussion](https://github.com/larmarange/analyse-R/issues/13)
+  - auteur(s) : fb
+  - données : debt (pays-années)
+  - classe : data_frame (mais en fait pas nécessaire)
+  - contenu : démo de ggplot2 avec geom_point, geom_line, geom_smooth, aes, scale, facet
+- __Graphiques de données libellées__ (avec ggplot2)
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : graphiques de mesures nominales/ordinales
+- __Données pondérées__ (avec survey) ([discussion](https://github.com/larmarange/analyse-R/issues/46))
+  - auteur(s) : jl
+  - données : questionr::hdv2003
+  - classe : survey
+  - contenu : attention, ne pas présenter ici les plans d'échantillonnage complexe
+- __Graphiques d'objets pondérés__ (avec survey + ggplot2)
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : geom_pointrange
+
+### Statistiques intermédiaires [analyser_inter_]
+
+> Utiliser broom et survey partout où c'est possible. 
+
+- __Comparaison de moyennes__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : tests paramétriques
+- __Comparaison de proportions__
+  - auteur(s) : 
+  - données : 
+  - classe : 
+  - contenu : tests non paramétriques (khi-deux, odds ratios)
+- __Régression linéaire__ (avec lm + broom)
+  - auteur(s) : 
+  - données : 
+  - classe : lm, survey
+  - contenu : régressions simples et multiples, lm + broom, diagnostics
+- __Régression logistique__
+  - auteur(s) : 
+  - données : 
+  - classe : glm, survey
+  - contenu : glm + broom, puis svyglm
+- __Analyse en composante prinicipale (ACP)__
+  - auteur(s) : 
+  - données : 
+  - classe : ade4 et FactoMineR
+  - contenu : analyse de correspondances, composantes principales
+- __Analyse des correspondances multiples (ACM)__
+  - auteur(s) : 
+  - données : 
+  - classe : ade4 et FactoMineR
+  - contenu : variables supplémentaires
+- __Classification ascendante hiérarchique (CAH)__
+  - auteur(s) : jl
+  - données : hdv2003
+  - classe : hclust, agnes, cluster, ade4 et FactoMineR
+  - contenu : variables supplémentaires
+
+
+### Statistiques avancées [analyser_avance_]
+
+- __Modèles linéaires à effets mixtes__
+    - lmer
+- __Modèles GEE__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/30)
+- __Analyse de survie__
+    - survival
+    - kaplan meier, cox
+- __ Analyse de séquences__
+    - TraMineR
+- __Séries temporelles__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/39)
+
+2 chapitres __cartographie__ : [discussion](https://github.com/larmarange/analyse-R/issues/14)
+
+- carto simple
+- carto/modèles (carto/réseaux ?)
+
+2 chapitres __réseaux__ :
+
+- réseaux statiques (one-mode et two-mode)
+- réseaux/modèles
+- réseaux dynamiques : cf. extras
+
 
 # Ancienne proposition
 
