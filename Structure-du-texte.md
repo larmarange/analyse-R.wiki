@@ -199,7 +199,7 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 - __Analyse de survie__
     - survival
     - kaplan meier, cox
-- __ Analyse de séquences__
+- __Analyse de séquences__
     - TraMineR
 - __Séries temporelles__
     - [discussion](https://github.com/larmarange/analyse-R/issues/39)
