@@ -52,7 +52,7 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - Extrait du chapitre actuel _Manipulation de données_
     - Indexation directe, par nom, par condition
     - R Base only
-- __Recodages de variables__
+- __Recodage__
     - Extrait du chapitre actuel _Manipulation de données_
     - R Base only + interfaces interactives de questionr
 - __Exporter des graphiques__
@@ -64,11 +64,11 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 
 - __Introduction à dplyr__
 - __Introduction à data.table__
-- __Doublons et valeurs uniques__
+- __Doublons__
 - __Tris__
     - Extrait du chapitre actuel _Manipulation de données_
     - R Base + dplyr + data.table
-- __Sous-populations__
+- __Sous-ensembles__
     - Extrait du chapitre actuel _Manipulation de données_
     - R Base + dplyr + data.table
 - __Fusion de tables__
