@@ -49,11 +49,11 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - Extrait du chapitre actuel _Manipulation de données_
     - Introduction des facteurs, puis des données labellisées (différences de structures)
 - __Indexation__
-    - Extrait du chapitre actuel _Présentation et Installation_
+    - Extrait du chapitre actuel _Manipulation de données_
     - Indexation directe, par nom, par condition
     - R Base only
 - __Recodages de variables__
-    - Extrait du chapitre actuel _Présentation et Installation_
+    - Extrait du chapitre actuel _Manipulation de données_
     - R Base only + interfaces interactives de questionr
 - __Exporter des graphiques__
 - __Où trouver de l'aide ?__
@@ -66,13 +66,13 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 - __Introduction à data.table__
 - __Doublons et valeurs uniques__
 - __Tris__
-    - Extrait du chapitre actuel _Présentation et Installation_
+    - Extrait du chapitre actuel _Manipulation de données_
     - R Base + dplyr + data.table
 - __Sous-populations__
-    - Extrait du chapitre actuel _Présentation et Installation_
+    - Extrait du chapitre actuel _Manipulation de données_
     - R Base + dplyr + data.table
 - __Fusion de tables__
-    - Extrait du chapitre actuel _Présentation et Installation_
+    - Extrait du chapitre actuel _Manipulation de données_
     - R Base + dplyr + data.table
 - __Gestion des dates__
     - R Base et lubridate
