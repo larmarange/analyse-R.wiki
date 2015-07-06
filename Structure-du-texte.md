@@ -1,4 +1,35 @@
-## Structure générale ([discussion](https://github.com/larmarange/analyse-R/issues/45))
+[DISCUSSION GÉNÉRALE](https://github.com/larmarange/analyse-R/issues/45)
+
+# Nouvelle proposition de structure
+
+Il s'agit d'organiser le site en trois grandes entrées thématiques (Manipuler / Analyser / Approfondir) afin de faciliter la recherche d'un chapitre précis.
+
+Les entrées seront organisées en sous-section dans une perspective du type Débutant / Intermédiaire / Avancé.
+
+1. **Manipuler**
+    - Prise en main (tout ce qu'il faut pour installer R, charger des données et les appeler)
+    - Manipulations de données (intermédiaire, i.e. tris, sous-populations, fusions, dates...)
+    - Manipulations de données (avancé, i.e. aggrégation, restructuration, SQL, scrapping...)
+2. **Analyser**
+    - Statistiques introductives (stats et graphs uni- et bivariés)
+    - Statistiques intermédiaires (modélisées, e.g. tests, régressions, analyses factorielles, clustering...)
+    - Statistiques avancées (hyper-modélisées, e.g. analyse de survie, de séquences...)
+3. **Approfondir**
+    - Programmation (syntaxe, Git, shiny, scrapping...)
+    - Graphiques (ggplot2 avancé, lattice avancé, graphiques complexes...)
+    - Divers (astuces, exemples d'analyses...)
+
+La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui proposera un plan de cours pour les personnes découvrant **R**, à savoir :
+
+1. Manipuler > Prise en main
+2. Analyser > Statistiques introductives
+3. Manipuler > Manipulations de données (intermédiaire)
+4. Analyser > Statistiques intermédiares
+5. Manipuler > Manipulations de données (avancé)
+6. Analyser > Statistiques avancées
+7. Approfondir
+
+# Ancienne proposition
 
 1. __Prise en main__ : tout ce qu'il faut pour installer R et charger des données
 2. __Analyse__ : trois parties
