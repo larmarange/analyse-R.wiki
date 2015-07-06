@@ -90,10 +90,10 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - ranking
     - cumulative functions
     - rolling functions (RcppRoll) 
-- __Remodeler ses données__
+- __Restructuration de données__
     - tidy data
     - reshape2, tidyr
-- __Manipuler du texte__
+- __Manipulation de texte__
     - stringin stringr
     - readxml?
 - __Bases de données SQL__
