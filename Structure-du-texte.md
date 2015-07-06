@@ -268,6 +268,13 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - à découper en plusieurs chapitres
     - à articuler avec analyse spatiale
 
+### Divers [approfondir_divers_]
+
+Cela peut être des astuces ou des exemples de code.
+
+- __Calculer un âge sous R__
+
+
 
 # Ancienne proposition
 
