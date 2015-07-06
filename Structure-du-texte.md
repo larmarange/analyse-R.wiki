@@ -58,17 +58,48 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 - _Exporter des graphiques_
 - _Où trouver de l'aide ?_
 
-## Manipulation de données (intermédiaire) [manipuler_int_]
-
+### Manipulation de données (intermédiaire) [manipuler_inter_]
 
 Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois 
 
-- Introduction à dplyr
-- Introduction à data.table
-- Doublons et valeurs uniques
-- Tris
-- Sous-populations
-- Fusion de tables
+- _Introduction à dplyr_
+- _Introduction à data.table_
+- _Doublons et valeurs uniques_
+- _Tris_
+    - Extrait du chapitre actuel _Présentation et Installation_
+    - R Base + dplyr + data.table
+- _Sous-populations_
+    - Extrait du chapitre actuel _Présentation et Installation_
+    - R Base + dplyr + data.table
+- _Fusion de tables_
+    - Extrait du chapitre actuel _Présentation et Installation_
+    - R Base + dplyr + data.table
+- _Gestion des dates_
+    - R Base et lubridate
+    - les différents formats de dates
+    - intervalles, périodes, durées
+    - calculs sur les dates
+
+### Manipulations de données (avancé) [manipuler_avance_]
+
+- _Aggrégation_
+    - summarise, by...
+    - min, max, mean, first, last...
+- _Fonctions à fenêtre_
+    - lead, lag
+    - ranking
+    - cumulative functions
+    - rolling functions (RcppRoll) 
+- _Remodeler ses données_
+    - tidy data
+    - reshape2, tidyr
+- _Manipuler du texte_
+    - stringin stringr
+    - readxml?
+- _Bases de données SQL_
+- _Collecter des données sur le web_
+  - scraping HTML/XML avec XPath : rvest (XML en backend)
+  - fichiers JSON
 
 # Ancienne proposition
 
