@@ -29,6 +29,47 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
 6. Analyser > Statistiques avancées
 7. Approfondir
 
+Note : les préfixes des noms de fichiers sont indiquer entre crochets
+
+## Manipuler [manipuler_]
+
+### Prise en main [manipuler_pem_]
+
+- _Présentation et Philosophie_
+    - Extrait du chapitre actuel _Présentation et Installation_
+- _Installation de R et Rstudio_
+    - Extrait du chapitre actuel _Présentation et Installation_
+- _Extensions_
+    - Extrait du chapitre actuel _Présentation et Installation_
+- _Premier contact_
+- _Premier travail avec les données_
+- _Organiser ses fichiers_
+- _Import/Export de données_
+- _Variables_
+    - Extrait du chapitre actuel _Manipulation de données_
+    - Introduction des facteurs, puis des données labellisées (différences de structures)
+- _Indexation_
+    - Extrait du chapitre actuel _Présentation et Installation_
+    - Indexation directe, par nom, par condition
+    - R Base only
+- _Recodages de variables_
+    - Extrait du chapitre actuel _Présentation et Installation_
+    - R Base only + interfaces interactives de questionr
+- _Exporter des graphiques_
+- _Où trouver de l'aide ?_
+
+## Manipulation de données (intermédiaire) [manipuler_int_]
+
+
+Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois 
+
+- Introduction à dplyr
+- Introduction à data.table
+- Doublons et valeurs uniques
+- Tris
+- Sous-populations
+- Fusion de tables
+
 # Ancienne proposition
 
 1. __Prise en main__ : tout ce qu'il faut pour installer R et charger des données
