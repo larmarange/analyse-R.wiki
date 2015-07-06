@@ -203,17 +203,70 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - TraMineR
 - __Séries temporelles__
     - [discussion](https://github.com/larmarange/analyse-R/issues/39)
+- __Analyse de réseaux__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/18)
+    - à découper en plusieurs chapitres ? création d'un objets réseau / visualiation / mesures, indicateurs / modélisation
+- __Analyse spatiale__
+    - contenu encore un peu flou
+    - autocorréalation spatiale
+    - interpolation spatiale par exemple
 
-2 chapitres __cartographie__ : [discussion](https://github.com/larmarange/analyse-R/issues/14)
+## Approfondir [approfondir_]
 
-- carto simple
-- carto/modèles (carto/réseaux ?)
+### Programmation [approfondir_code_] 
 
-2 chapitres __réseaux__ :
+- __Formules (la notation "équation")__
+- __Structures conditionnelles__
+    - conditions : if/else
+    - boucles : for/while
+    - messages : print, cat
+    - contrôle : stopifnot, message/warning/error
+- __Expressions régulières__
+    - grepl, gsub, str_count, str_match, str_extract, str_extract_al
+- __Écrire ses propres fonctions__
+- __Shiny et les interfaces interactives__
+    - ex. l'appli "Prénoms" de Baptiste Coulmont ?
+- __RStudio et Git__
+    - GitHub et GitLab (le second offrant gratuitement des rep privés)
+- __Développer un package__
+    - présentation de base avec roxygen et dvpt sous RStudio
+    - renvoyer vers d'autres ressources pour aller plus loin
 
-- réseaux statiques (one-mode et two-mode)
-- réseaux/modèles
-- réseaux dynamiques : cf. extras
+### Graphiques [approfondir_graph_]
+
+- __ggplot2 et la grammaire des graphiques__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/13)
+    - présentation des différents éléments d'un graphique
+    - les esthétiques
+    - les géométries
+    - les coordonnées
+    - les échelles
+    - les facettes
+    - la légende
+- __Étendre ggplot2__
+    - ggfortigy
+    - ggally
+    - ggdendro
+    - ggtern
+- __lattice : graphiques et formules__
+- __Diagrammes__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/16)
+    - diagramme, graphviz, diagrammeR
+- __Représenter des flux__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/32)
+    - diagrammes de Sankey riverplot, rchart, d3js
+    - visualisation circulaire avec circlize et arcdiagram
+- __Réseaux dynamiques__
+    - avec Gephi + Sigma.js
+    - avec R + .gif (animation)
+    - avec d3 ou ndtv
+    - voir comment articuler avec les chapitres d'analyse (qui peuvent contenir les graphs non dynamiques)
+- __ggvis et les graphiques interactifs__
+- __htmlwidjets et la puissance de javascript__
+- __Cartes__
+    - [discussion](https://github.com/larmarange/analyse-R/issues/14)
+    - à découper en plusieurs chapitres
+    - à articuler avec analyse spatiale
 
 
 # Ancienne proposition
