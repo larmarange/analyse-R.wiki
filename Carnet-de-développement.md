@@ -24,3 +24,16 @@ Plus généralement, il s'agit de faire tout ce qu'on peut avec les packages du 
 Dans les versions récentes de `dplyr`, les fonctionnalités de `dplyr` peuvent s'appliquer à un objet `data.table`.
 
 Dans le cas de fichiers de données d'exemple, on les fournira sous format `data_frame` et, si on utilise `data.table`, on aura un appel explicite à `as.data.table`
+
+## Eléments communs aux fichiers .Rmd
+
+Les fichiers commenceronts tous par
+
+    ---
+    title: "Analyse en composantes principales (ACP)"
+    ---
+    
+    ```{r options_communes, include=FALSE}
+    source("options_communes.R")
+    knitr::opts_chunk$set(fig.path = 'images/analyser/inter/acp/')
+    ```
