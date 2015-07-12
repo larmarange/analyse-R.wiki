@@ -21,17 +21,13 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
 
 1. Manipuler > Prise en main
 2. Analyser > Statistiques introductives
-3. Manipuler > Manipulations de données (intermédiaire)
+3. Manipuler > Manipulations de données
 4. Analyser > Statistiques intermédiares
-5. Manipuler > Manipulations de données (avancé)
-6. Analyser > Statistiques avancées
-7. Approfondir
 
-Note : les préfixes des noms de fichiers sont indiquer entre crochets
 
-## Manipuler [manipuler_]
+## Manipuler 
 
-### Prise en main [manipuler_pem_]
+### Prise en main
 
 - __Présentation et Philosophie__
     - Extrait du chapitre actuel _Présentation et Installation_
@@ -42,7 +38,7 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 - __Premier contact__
 - __Premier travail avec les données__
 - __Organiser ses fichiers__
-- __Import/Export de données__
+- __Import de données__
 - __Variables__
     - Extrait du chapitre actuel _Manipulation de données_
     - Introduction des facteurs, puis des données labellisées (différences de structures)
@@ -56,9 +52,9 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
 - __Exporter des graphiques__
 - __Où trouver de l'aide ?__
 
-### Manipulation de données (intermédiaire) [manipuler_inter_]
+### Manipulation de données
 
-> Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois comment faire avec R Base, dplyr et data.table, successivement.
+> Une fois les chapitres introductifs à dplyr et data.table (reprenant ce qui a été vu dans *prise en main*), les chapitres suivant de cette section présenteront à la fois comment faire avec R Base, dplyr et data.table, successivement, lorsque c'est pertinent.
 
 - __Introduction à dplyr__
 - __Introduction à data.table__
@@ -77,9 +73,6 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
     - les différents formats de dates
     - intervalles, périodes, durées
     - calculs sur les dates
-
-### Manipulations de données (avancé) [manipuler_avance_]
-
 - __Aggrégation__
     - summarise, by...
     - min, max, mean, first, last...
@@ -99,6 +92,11 @@ Note : les préfixes des noms de fichiers sont indiquer entre crochets
   - scraping HTML/XML avec XPath : rvest (XML en backend)
   - fichiers JSON
 
+### Export
+
+- __Export de données__
+- __Export de graphiques__
+- __Export de tableaux__
 
 ## Analyser [analyser_] 
 
