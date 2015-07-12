@@ -98,9 +98,9 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
 - __Export de graphiques__
 - __Export de tableaux__
 
-## Analyser [analyser_] 
+## Analyser
 
-### Statistiques introductives [analyser_intro_]
+### Statistiques introductives 
 
 > On utilisera à la fois des données de types micro (e.g. hdv2009) et macro (e.g. rp99), en précisant à chaque fois que c'est nécessaires les différences entre facteurs et données labellisées.
 >
@@ -145,7 +145,7 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
   - classe : 
   - contenu : geom_pointrange
 
-### Statistiques intermédiaires [analyser_inter_]
+### Statistiques intermédiaires 
 
 > Utiliser broom et survey partout où c'est possible. 
 
@@ -207,9 +207,9 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
     - autocorréalation spatiale
     - interpolation spatiale par exemple
 
-## Approfondir [approfondir_]
+## Approfondir
 
-### Graphiques [approfondir_graph_]
+### Graphiques 
 
 - __ggplot2 et la grammaire des graphiques__
     - [discussion](https://github.com/larmarange/analyse-R/issues/13)
@@ -246,7 +246,7 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
     - à articuler avec analyse spatiale
 
 
-### Programmation [approfondir_code_] 
+### Programmation 
 
 - __Formules (la notation "équation")__
 - __Structures conditionnelles__
@@ -266,7 +266,7 @@ La page d'accueil comportera un onglet **Débuter avec R et RStudio* qui propose
     - renvoyer vers d'autres ressources pour aller plus loin
 
 
-### Divers [approfondir_divers_]
+### Divers
 
 Cela peut être des astuces ou des exemples de code.
 
