@@ -35,9 +35,4 @@ Les fichiers commenceronts tous par
     
     ```{r options_communes, include=FALSE}
     source("options_communes.R")
-    knitr::opts_chunk$set(fig.path = 'images/analyser/inter/acp/')
     ```
-
-On pensera bien sûr à adapter le titre et le répertoires des figures produites à chaque fois.
-
-**ATTENTION :** les répertoires `images/manipuler`, `images/analyser` et `images/approfondir` n'ont vocation à n'accueillir que les images générées automatiquement par `knitr`. Plus précisément, ces répertoires sont supprimés et regénés entièrement à chaque re-build du site. Dès lors, les captures d'écran seront stockées directement dans `images`.
