@@ -89,7 +89,7 @@ Exemples :
 
 ## Valeurs manquantes
 
-`NA`
+    `NA`
 
 ## Autres balises HTML
 
