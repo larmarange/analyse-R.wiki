@@ -42,7 +42,7 @@ Le mot sera indiqué en _italique_.
 
 Exemple :
 
-    le _package_
+    un mot en _English_
 
 ## Packages R
 
@@ -58,7 +58,7 @@ Le nom sera indiqué dans une balise `<code>` ou l'équivalent Markdown (_backti
 
 Le package dont est issu cette fonction sera précisé dans un attribut "data-pkg". Exemples :  
 
-    _package_ `freq`{data-pkg="questionr"}
+    `freq`{data-pkg="questionr"}
 
 Un lien vers la page de documentation sur rdocumentation.org sera généré automatiquement, dans le cas
 présent vers http://www.rdocumentation.org/packages/questionr/functions/freq
