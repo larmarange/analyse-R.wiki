@@ -46,11 +46,11 @@ Exemple :
 
 ## Packages R
 
-Le nom sera indiqué en gras, dans une balise strong avec une classe CSS égale à `"package"` ou `"pkg"`.
+Le nom sera indiqué en code avec une classe `"pkg"`.
 
 Exemples :
 
-    <strong class="pkg">questionr</strong>
+    `questionr`{.pkg}
 
 ## Fonctions R
 
@@ -78,6 +78,8 @@ Pour la fonction `tail` de l'extension **utils** qui est documentée sur la mêm
 ## Objets, variables, arguments
 
 Balise `<code>` ou équivalent Markdown (_backticks_).
+
+`<var>nom</var>` pour les noms de variables (colonnes d'un tableau)
 
 Exemples :  
 
